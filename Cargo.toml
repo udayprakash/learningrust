@@ -1,0 +1,5 @@
+[workspace]
+members = [
+    "merge-strings-alternately"
+]
+resolver = "2"
