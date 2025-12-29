@@ -1,5 +1,6 @@
 [workspace]
 members = [
-    "merge-strings-alternately"
+    "merge-strings-alternately",
+    "find-the-difference"
 ]
 resolver = "2"
